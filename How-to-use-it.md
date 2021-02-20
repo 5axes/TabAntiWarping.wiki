@@ -20,3 +20,17 @@ To get the right result you should activate the option Enable Support Brim in th
 
 
 >Note: it's easier to add/remove tabs when you are in "Solid View" mode
+
+
+### Update V1.1.0
+
+New option "Define as Capsule" to create a Capsule style tab. 
+
+![Menu](https://github.com/5axes/TabAntiWarping/blob/master/images/menu.png)
+
+This new design has been integrated following the request of [Reality4DEvolution](https://github.com/Reality4DEvolution) in this post :[https://github.com/5axes/TabAntiWarping/issues/7](https://github.com/5axes/TabAntiWarping/issues/7) 
+
+![Capsule design](https://github.com/5axes/TabAntiWarping/blob/master/images/capsule.png)
+
+The new design should offer a bevel on the outsite of the tab to be much more easy to remove, as you can get the scraper under it, and start to remove the project much easier.
+![Scrapper](https://github.com/5axes/TabAntiWarping/blob/master/images/test-capsule.jpg)
