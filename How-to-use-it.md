@@ -1,5 +1,5 @@
 - Load a model in Cura and select it
-- Click on the "Tab Anti warping" button on the left toolbar
+- Click on the "Tab Anti Warping" button on the left toolbar
 - Change de value for the tab *Size* in numeric input field in the tool panel if necessary
 
 ![option](https://github.com/5axes/TabAntiWarping/blob/master/images/option.jpg)
