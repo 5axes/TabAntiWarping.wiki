@@ -34,3 +34,11 @@ This new design has been integrated following the request of [Reality4DEvolution
 
 The new design should offer a bevel on the outsite of the tab to be much more easy to remove, as you can get the scraper under it, and start to remove the project much easier.
 ![Scrapper](https://github.com/5axes/TabAntiWarping/blob/master/images/test-capsule.jpg)
+
+### Update V1.2.0
+
+New option "Number of layer" to create tabs with several layer height. 
+
+![Menu](https://github.com/5axes/TabAntiWarping/blob/master/images/menu.jpg)
+
+If the number of layer is bigger than 1, then the **Support Density** is automaticaly set to 100%
