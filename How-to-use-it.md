@@ -15,7 +15,7 @@
 >- you can specify a value for the Support X/Y distance in the input field *X/Y distance*. This modification will also update the Support setting **Support X/Y distance**. In this case a message will de displayed to inform the user of this modification :
 >![Message](https://github.com/5axes/TabAntiWarping/blob/master/images/message.jpg)
 
-To get the right result you should activate the option Enable Support Brim in the Support settings section :
+To get the right result you should activate the option **Enable Support Brim** in the Support settings section :
 ![Settings](https://github.com/5axes/TabAntiWarping/blob/master/images/settings.jpg)
 
 
