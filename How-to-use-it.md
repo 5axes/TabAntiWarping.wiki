@@ -8,12 +8,14 @@
 
 - **Clicking existing tab cylinder deletes it**
 
-- **Clicking existing tab cylinder + Ctrl** switch automaticaly to the Translate Tool to modify the position of the element.
+
 
 * The height of the tab is automaticaly set to the ***Initial Layer Height***
 
 
 >Note: it's easier to add/remove tabs when you are in "Solid View" mode
+
+- **Clicking existing tab cylinder + Ctrl** switch automaticaly to the Translate Tool to modify the position of the element.
 
 
 ## X/Y distance
