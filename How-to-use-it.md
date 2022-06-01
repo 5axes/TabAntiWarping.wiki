@@ -18,7 +18,7 @@
 - **Clicking existing tab cylinder + Ctrl** switch automaticaly to the Translate Tool to modify the position of the element.
 
 
-## X/Y distance
+## X/Y Distance
 
 You can specify a value for the Support X/Y distance in the input field *X/Y distance*. This modification will also update the Support setting **Support X/Y distance**. In this case a message will de displayed to inform the user of this modification :
 ![Message](https://github.com/5axes/TabAntiWarping/blob/master/images/message.jpg)
