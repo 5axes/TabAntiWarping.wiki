@@ -21,8 +21,19 @@ To get the right result you should activate the option **Enable Support Brim** i
 
 >Note: it's easier to add/remove tabs when you are in "Solid View" mode
 
+## Number of layer
 
-### Update V1.1.0
+The option "Number of layer" can be used to create tabs with several layer height. 
+
+![Menu](https://github.com/5axes/TabAntiWarping/blob/master/images/menu.jpg)
+
+
+If the number of layer is bigger than 1, then the **Support Density** is automaticaly set to 100%.
+
+![Message 100%](https://github.com/5axes/TabAntiWarping/blob/master/images/message100pc.jpg)
+
+
+## Define as Capsule
 
 New option "Define as Capsule" to create a Capsule style tab. 
 
@@ -33,19 +44,11 @@ This new design has been integrated following the request of [Reality4DEvolution
 ![Capsule design](https://github.com/5axes/TabAntiWarping/blob/master/images/capsule.png)
 
 The new design should offer a bevel on the outsite of the tab to be much more easy to remove, as you can get the scraper under it, and start to remove the project much easier.
+
 ![Scrapper](https://github.com/5axes/TabAntiWarping/blob/master/images/test-capsule.jpg)
 
-### Update V1.2.0
-
-New option "Number of layer" to create tabs with several layer height. 
-
-![Menu](https://github.com/5axes/TabAntiWarping/blob/master/images/menu.jpg)
 
 
-If the number of layer is bigger than 1, then the **Support Density** is automaticaly set to 100%.
-
-![Message 100%](https://github.com/5axes/TabAntiWarping/blob/master/images/message100pc.jpg)
-
-
+# Youtube Video 
 
 [![Version 2.5.5](http://img.youtube.com/vi/f2QXBWynIog/0.jpg)](http://www.youtube.com/watch?v=f2QXBWynIog)
