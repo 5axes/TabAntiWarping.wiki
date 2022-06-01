@@ -41,7 +41,7 @@ If the number of layer is bigger than 1, then the **Support Density** is automat
 
 ## Define as Capsule
 
-New option "Define as Capsule" to create a Capsule style tab. 
+The option "Define as Capsule" can be set to create a Capsule style tab. 
 
 ![Menu](https://github.com/5axes/TabAntiWarping/blob/master/images/menu.png)
 
