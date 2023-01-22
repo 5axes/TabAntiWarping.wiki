@@ -7,6 +7,7 @@ One of the key settings to consider when using the Tab Anti Warping plugin is th
 ![Tab with height >1 and Support Density 20%](https://github.com/5axes/TabAntiWarping/blob/master/images/support20pc.png)
 
 Tab with height >1 and Support Density 20%
+
 ![Tab with height >1 and Support Density 100%](https://github.com/5axes/TabAntiWarping/blob/master/images/support100pc.png)
 
 Tab with height >1 and Support Density 100%
@@ -23,6 +24,7 @@ Finally, you can use the "Enable Support Brim" setting to produce a solid layer.
 ![Tab without "Enable Support Brim"](https://github.com/5axes/TabAntiWarping/blob/master/images/support_without_enable_support_brim.png)
 
 Tab without "Enable Support Brim"
+
 ![Tab with "Enable Support Brim"](https://github.com/5axes/TabAntiWarping/blob/master/images/support_wit_enable_support_brim.png)
 
 Tab without "Enable Support Brim"
