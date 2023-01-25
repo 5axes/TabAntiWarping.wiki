@@ -19,7 +19,9 @@ Another solution to getting a solid support is to use the "**Support Wall Line C
 Tab with Support Diameter 10 Wall Line Count = 6
 
 
-Finally, you can use the "Enable Support Brim" setting to produce a solid layer. This setting will create a brim around the base of the print, which can help to improve the adhesion of the first layer and prevent warping.
+## Enable Support Brim
+
+Finally, and certainly the most important; you can use the "Enable Support Brim" setting to produce a solid layer. This setting will create a brim around the base of the print, which can help to improve the adhesion of the first layer and prevent warping.
 
 ![Tab without "Enable Support Brim"](https://github.com/5axes/TabAntiWarping/blob/master/images/support_without_enable_support_brim.png)
 
