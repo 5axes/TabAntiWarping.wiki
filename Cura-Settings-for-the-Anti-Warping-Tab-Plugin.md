@@ -34,4 +34,5 @@ Tab without "Enable Support Brim"
 Overall, by adjusting the Support density, Support Wall Line Count and Enable Support Brim settings, you can ensure that you get the best results with the Tab Anti Warping plugin in Cura. This will help to prevent warping and improve the adhesion of the first layer, resulting in a high-quality print.
 
 
-In conclusion, the Tab Anti Warping plugin is a useful tool to prevent warping, but it's the correct setting of the various parameters in Cura that ensures proper creation of the media. Users should experiment with different settings to find the right balance for their specific model and printer. It's important to remember that the plugin alone does not ensure proper creation of the media and the correct setting of these parameters is the responsibility of the users.
+
+In conclusion, the Tab Anti Warping plugin is a useful tool to prevent warping, but it's the correct setting of the various parameters in Cura that ensures proper creation of the tabs. Users should experiment with different settings to find the right balance for their specific model and printer. It's important to remember that the plugin alone does not ensure proper creation of the tabs and the correct setting of these parameters is the responsibility of the users.
